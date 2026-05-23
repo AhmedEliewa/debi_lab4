@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Student Form</title>
+
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+
+    <div class="container1">
+      <label>Student Name</label>
+      <input type="text" id="studentName">
+      <p class="error" id="nameError"></p>
+
+      <label>Student Grade</label>
+      <input type="number" id="studentGrade">
+      <p class="error" id="gradeError"></p>
+
+      <button onclick="addStudent()">Add</button>
+
+      <div class="controls">
+        <label>Sort</label>
+        <select id="sort" onchange="sortTable()">
+          <option value="name">Name</option>
+          <option value="grade">Grade</option>
+        </select>
+
+        <label>Filter</label>
+        <select id="filter" onchange="filterTable()">
+          <option value="all">All</option>
+          <option value="success">Success</option>
+          <option value="failed">Failed</option>
+        </select>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Grade</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+
+    <hr>
+
+    <section class="section1">
+      <div class="container2">
+        <div class="box red"></div>
+        <div class="box green"></div>
+        <div class="box blue"></div>
+      </div>
+    </section>
+
+    <hr>
+
+    <section class="section2">
+      <div class="game">
+        <div id="egg">🥚</div>
+        <div id="basket">🧺</div>
+        <div id="ground"></div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+
+</html>

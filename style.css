@@ -1,0 +1,119 @@
+.container1 {
+  width: 400px;
+  margin: 20px auto;
+  padding: 10px;
+  box-shadow: 0 0 20px 10px rgb(216, 213, 213);
+}
+
+input,
+select,
+button {
+  width: 100%;
+  margin: 5px 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  margin-top: 15px;
+  border-collapse: collapse;
+}
+
+td,
+th {
+  border: 1px solid #ccc;
+  padding: 5px;
+  text-align: center;
+}
+
+.success {
+  background-color: #c8f7c5;
+}
+
+.failed {
+  background-color: #f7c5c5;
+}
+
+
+/* ------------------------------ */
+.section1 {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.container2 {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+.red {
+  background-color: red;
+}
+
+.green {
+  background-color: green;
+}
+
+.blue {
+  background-color: blue;
+}
+
+.disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+/* ------------------------------ */
+.section2 {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.game {
+  width: 400px;
+  height: 500px;
+  border: 2px solid black;
+  position: relative;
+  overflow: hidden;
+}
+
+#egg {
+  position: absolute;
+  top: 0;
+  left: 180px;
+  font-size: 30px;
+}
+
+#basket {
+  position: absolute;
+  bottom: 20px;
+  left: 160px;
+  font-size: 40px;
+}
+
+#ground {
+  position: absolute;
+  bottom: 0;
+  height: 5px;
+  width: 100%;
+  background: brown;
+}
